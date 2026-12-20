@@ -14,8 +14,8 @@ assets/videos/main-demo.mp4
 
 | 文件 | 内容 | 分辨率 | 时长 |
 |---|---|---|---|
-| `lymma-iphone-interactions.mp4` | iPhone 全链路交互实录 | 780×1688 | 29.0s |
-| `mochi-stage-v1-demo.mp4` | 墨驰 2D 舞台互动演示 | 880×1912 | 11.1s |
+| `lymma-iphone-interactions.mp4` | iPhone 新三栏（运动·健康·社交）全链路交互实录 | 780×1688 | 32.2s |
+| `mochi-stage-v1-demo.mp4` | 墨驰 2D 动态小屋与三栏主舞台 | 780×1688 | 11.5s |
 | `lymma-demo-squat.mp4` | Vision 2D 骨架 · 徒手深蹲 | 1292×760 | 4.0s |
 | `lymma-demo-curl.mp4` | Vision 2D 骨架 · 哑铃弯举 | 1292×760 | 4.0s |
 | `lymma-demo-press.mp4` | Vision 2D 骨架 · 哑铃卧推 | 1292×760 | 4.0s |

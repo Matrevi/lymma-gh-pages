@@ -31,14 +31,14 @@ window.LYMMA_DEMO_DATA = {
       categoryLabel: 'iPhone 实景',
       title: 'iPhone 全链路交互实录（语音排期 · 日历 · 饮食 · 社群）',
       shortTitle: 'iPhone 全链路交互',
-      src: 'assets/videos/lymma-iphone-interactions.mp4',
+      src: 'assets/videos/lymma-iphone-interactions.mp4?v=3tab',
       poster: 'assets/images/phone-home.jpg',
-      duration: '0:29',
+      duration: '0:32',
       resolution: '780×1688',
       aspect: 'portrait',
       cues: [
-        '墨驰语音助手支持 FTS5 60 天本地记忆，决策卡必须本人确认后才写入日历与饮食',
-        '887 项标准动作 + 24 道 Atwater 核验菜谱（7 类过敏原过滤）双白名单防幻觉',
+        '采用最新三栏底部导航（运动 · 健康 · 社交），完整串联墨驰对话、智能排期、相机计次核对、安全菜谱、体重趋势与徽章库',
+        '887 项标准动作 + 24 道 Atwater 核验菜谱（7 类过敏原过滤）双白名单防幻觉，所有草稿必须本人确认后才落盘',
         '核心训练记录、日历、饮食与 6 大圈子离线指导卡在断网状态下全部可用'
       ]
     },
@@ -47,12 +47,12 @@ window.LYMMA_DEMO_DATA = {
       indexLabel: '02',
       category: 'mochi',
       categoryLabel: '墨驰陪伴',
-      title: '墨驰 2D 舞台与实时互动体验',
+      title: '墨驰 2D 动态小屋与三栏主舞台',
       shortTitle: '墨驰舞台交互',
-      src: 'assets/videos/mochi-stage-v1-demo.mp4',
-      poster: 'assets/images/room-morning.jpg',
-      duration: '0:11',
-      resolution: '880×1912',
+      src: 'assets/videos/mochi-stage-v1-demo.mp4?v=3tab',
+      poster: 'assets/images/phone-home.jpg',
+      duration: '0:12',
+      resolution: '780×1688',
       aspect: 'portrait',
       cues: [
         '轻量 2D 烘焙光影 + 40 帧精灵动画替代高功耗重渲染，老机型同样省电不发烫',
@@ -336,8 +336,8 @@ window.LYMMA_DEMO_DATA = {
     {
       id: 'stage',
       label: '完整舞台互动',
-      video: 'assets/videos/mochi-stage-v1-demo.mp4',
-      poster: 'assets/images/room-morning.jpg',
+      video: 'assets/videos/mochi-stage-v1-demo.mp4?v=3tab',
+      poster: 'assets/images/phone-home.jpg',
       aspect: 'portrait',
       caption: 'iPhone 首页完整墨驰舞台实景，下方直接唤起按住说话与一键开练'
     },
