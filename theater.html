@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lymma · 现场投屏剧场模式</title>
+  <link rel="icon" type="image/png" href="assets/lymma-logo-icon-dark.png">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="theater-body">
+  <input id="local-video-input" type="file" accept="video/*" hidden>
+
+  <!-- Top HUD -->
+  <header class="theater-hud-top">
+    <div style="display: flex; align-items: center; gap: 14px; min-width: 0;">
+      <a href="index.html" aria-label="返回 Lymma 简介页">
+        <img src="assets/lymma-logo-horizontal-dark.svg" alt="Lymma" style="height: 30px;">
+      </a>
+      <span id="stage-badge" class="stage-badge">01 · iPhone 实景</span>
+      <span id="stage-title" class="stage-title">iPhone 全链路交互实录</span>
+    </div>
+
+    <div class="ctrl-group">
+      <button type="button" class="ctrl-btn" data-pick-local>导入本地主视频</button>
+      <button id="btn-hud" type="button" class="ctrl-btn">隐藏控件 (H)</button>
+      <button id="btn-fs" type="button" class="ctrl-btn active">全屏 (F)</button>
+      <a href="index.html" class="ctrl-btn">返回简介页</a>
+    </div>
+  </header>
+
+  <!-- Main Edge-to-Edge Video Stage -->
+  <main class="theater-main">
+    <div id="stage-viewport" class="video-viewport aspect-portrait">
+      <video id="stage-video" playsinline preload="metadata"></video>
+
+      <div id="main-slot-overlay" class="main-slot-overlay">
+        <div class="drop-card">
+          <h3>现场主视频预留槽（00）</h3>
+          <p>
+            可直接将本机录制好的 <code>.mp4 / .mov / .webm</code> 演示视频拖到画面中离线播放，
+            或把文件命名为 <code>main-demo.mp4</code> 放进仓库 <code>assets/videos/</code> 自动加载
+          </p>
+          <div class="drop-actions">
+            <button type="button" class="btn btn-primary" data-pick-local>选择本地视频文件</button>
+            <button type="button" class="btn btn-dark-ghost" data-start-reel>直接开始 13 段实景联播</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom HUD + Chapter Dock -->
+  <footer class="theater-hud-bottom">
+    <div class="seek-row">
+      <button id="btn-prev" type="button" class="ctrl-btn">⏮</button>
+      <button id="btn-play" type="button" class="ctrl-btn active">▶ 播放</button>
+      <button id="btn-next" type="button" class="ctrl-btn">⏭</button>
+      <input id="seek-bar" class="seek-bar" type="range" min="0" max="100" step="0.1" value="0" aria-label="播放进度">
+      <span id="time-readout" class="time-readout num">00:00 / 00:00</span>
+      <button id="btn-auto" type="button" class="ctrl-btn active">连播：开</button>
+      <button id="btn-loop" type="button" class="ctrl-btn">循环：关</button>
+      <select id="speed-select" class="ctrl-select" aria-label="倍速">
+        <option value="0.75">0.75×</option>
+        <option value="1" selected>1.0×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+      </select>
+      <button id="btn-mute" type="button" class="ctrl-btn">声音：开</button>
+    </div>
+
+    <div id="theater-dock" class="theater-dock" aria-label="演示分镜快速切换"></div>
+
+    <div class="kbd-hints">
+      <div>
+        快捷键：
+        <kbd>Space</kbd> 播放/暂停 ·
+        <kbd>←</kbd><kbd>→</kbd> 切换分镜 ·
+        <kbd>0</kbd>-<kbd>9</kbd> 直达章节 ·
+        <kbd>A</kbd> 连播 ·
+        <kbd>L</kbd> 循环 ·
+        <kbd>F</kbd> 全屏 ·
+        <kbd>H</kbd> 隐藏/显示控件
+      </div>
+      <div>支持直接拖拽本地视频到画面即刻离线直播</div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
